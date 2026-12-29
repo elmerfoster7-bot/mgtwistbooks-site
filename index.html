@@ -312,7 +312,7 @@ var books = [
   { num: "Book 5", arc: "arc1", theme: "Fear of Spiders", title: " Louie and the Giant Spider ", lesson: "Little creatures are often gentle artists when we look closer.", cast: "Greta the Spider", url: "amazon.com/dp/B0HY117TYS?binding=paperback&ref=dbs_dp_rwt_sb_pc_tpbk" },
   { num: "Book 6", arc: "arc1", theme: "First Day of School", title: " Louie and the First Day of School ", lesson: "New places feel welcoming once you share a smile and make a friend.", cast: "Professor Hoot & Fern", url: "amazon.com/dp/B0HY117TYS?binding=paperback&ref=dbs_dp_rwt_sb_pc_tpbk" },
   { num: "Book 7", arc: "arc1", theme: "First Day of School", title: " Louie Gets Lost in the Woods ", lesson: "New places feel welcoming once you share a smile and make a friend.", cast: "Professor Hoot & Fern", url: "amazon.com/dp/B0HY117TYS?binding=paperback&ref=dbs_dp_rwt_sb_pc_tpbk" },
-  { num: "Book 8", arc: "arc1", theme: "Thunderstorms", title: "Louie and the Thunderstorm", lesson: "Deep breaths and understanding how storms work calm big worries.", cast: "Rumble the Thunder Dragon", url: "aamazon.com/dp/B0HY117TYS?binding=paperback&ref=dbs_dp_rwt_sb_pc_tpbk" },
+  { num: "Book 8", arc: "arc1", theme: "Thunderstorms", title: "Louie and the Thunderstorm", lesson: "Deep breaths and understanding how storms work calm big worries.", cast: "Rumble the Thunder Dragon", url: "amazon.com/dp/B0HY117TYS?binding=paperback&ref=dbs_dp_rwt_sb_pc_tpbk" },
   { num: "Book 9", arc: "arc1", theme: "Sleeping Alone", title: "Louie Sleeps Alone", lesson: "Courage lives right inside your own heart even when the room is quiet.", cast: "Twinkle the Dream Sprite", url: "amazon.com/dp/B0HY117TYS?binding=paperback&ref=dbs_dp_rwt_sb_pc_tpbk" },
   { num: "Book 10", arc: "arc1", theme: "Giant Shadows", title: "Louie and the Strange Shadow", lesson: "Small lights cast big shadows - taking a closer look reveals the truth.", cast: "Luna the Firefly", url: "amazon.com/dp/B0HY117TYS?binding=paperback&ref=dbs_dp_rwt_sb_pc_tpbk" },
   { num: "Book 11", arc: "arc1", theme: "Loud Echoes", title: "Louie Faces the Big Roar", lesson: "Take a breath, shine your light, and look - the bravest heart of all.", cast: "Benny the Beaver", url: "amazon.com/dp/B0HY117TYS?binding=paperback&ref=dbs_dp_rwt_sb_pc_tpbk" },
@@ -434,30 +434,48 @@ renderCast();
   <div class="cast-grid" id="castGrid"></div>
 </section>
 
-<section id="printables" class="section">
-  <h2 class="section-title">For Parents, Kids &amp; Teachers</h2>
-  <p class="section-subtitle">Free Louie Coloring &amp; Bravery Printables</p>
-  <p style="text-align:center;margin-bottom:30px;">Download free sample coloring sheets, seek-and-find checklists, and Louie's bedtime calm-down poster to print at home or in the classroom!</p>
-  <div class="printables-box">
-    <div class="printables-grid">
-      <div class="printable-item">
-        <h4>🎨 Louie &amp; Friends Coloring Pack</h4>
-        <p>5 printable 8.5" x 11" coloring pages featuring Louie, Pip the Ghost, Barnaby, Fern the Fox, and Rumble.</p>
-        <a href="#" class="btn-download">Download Free PDF</a>
+<!-- Printables Download Section -->
+    <section id="printables" class="printables-section">
+      <div class="section-header">
+        <h2>Free Kids’ Activity Printables</h2>
+        <p>Print these 8.5" &times; 11" activity sheets at home for bedtime calm-down routines, coloring fun, and reading milestones.</p>
       </div>
-      <div class="printable-item">
-        <h4>🔦 Bedtime Bravery Poster</h4>
-        <p>Louie's 3-step calm-down routine: 1. Smell the Flower, 2. Blow the Breeze, 3. Shine Your Light!</p>
-        <a href="#" class="btn-download">Download Free PDF</a>
+
+      <div class="download-grid">
+        <div class="download-card">
+          <div>
+            <span class="printable-tag tag-coloring">5-Page PDF Pack</span>
+            <h3>Louie &amp; Friends Coloring Pack</h3>
+            <p>Bold, kid-friendly coloring pages featuring Louie, Pip the Ghost, Barnaby, Fern the Fox, and Rumble the Thunder Dragon.</p>
+          </div>
+          <a href="/downloads/Louie-and-Friends-Coloring-Pack.pdf" download="Louie-and-Friends-Coloring-Pack.pdf" class="btn-download coral">
+            Download Coloring Pack (PDF)
+          </a>
+        </div>
+
+        <div class="download-card">
+          <div>
+            <span class="printable-tag tag-poster">8.5" &times; 11" Wall Poster</span>
+            <h3>Bedtime Bravery Poster</h3>
+            <p>Hang Louie’s 3-Step Calm-Down Routine (<em>Smell the Flower, Blow the Breeze, Shine Your Light!</em>) right beside your child’s bed.</p>
+          </div>
+          <a href="/downloads/Louie-Bedtime-Bravery-Poster.pdf" download="Louie-Bedtime-Bravery-Poster.pdf" class="btn-download">
+            Download Bravery Poster (PDF)
+          </a>
+        </div>
+
+        <div class="download-card">
+          <div>
+            <span class="printable-tag tag-tracker">Series Reading Chart</span>
+            <h3>25-Book Collector’s Tracker</h3>
+            <p>Color in or check off a flashlight badge for every adventure from <em>Book 1: Louie and the Monster Under the Bed</em> to <em>Book 25: Louie’s Brave Heart</em>.</p>
+          </div>
+          <a href="/downloads/Louie-25-Book-Collectors-Tracker.pdf" download="Louie-25-Book-Collectors-Tracker.pdf" class="btn-download gold">
+            Download Book Tracker (PDF)
+          </a>
+        </div>
       </div>
-      <div class="printable-item">
-        <h4>⭐ 25-Book Collector's Tracker</h4>
-        <p>A printable star chart so young readers can color a flashlight every time they finish a Louie adventure.</p>
-        <a href="#" class="btn-download">Download Free PDF</a>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
 <section id="about" class="section">
   <div class="author-card">
