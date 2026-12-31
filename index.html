@@ -82,7 +82,8 @@ section{padding:56px 0;}
 .btn-download{display:inline-block;background:var(--louie-green);color:#fff;text-decoration:none;font-weight:800;font-size:.88rem;padding:9px 16px;border-radius:999px;}
 .btn-download:hover{background:#2E7D32;}
 .author-card{background:#FFFFFF;border-radius:var(--radius-lg);padding:40px;box-shadow:var(--shadow-soft);display:grid;grid-template-columns:1fr 2fr;gap:32px;align-items:center;border:1.5px solid #F1ECE1;}
-.author-badge-circle{width:160px;height:160px;margin:0 auto;border-radius:50%;background:linear-gradient(135deg,var(--louie-red),var(--flashlight-gold));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Fredoka',sans-serif;font-size:1.5rem;text-align:center;box-shadow:0 10px 24px rgba(229,57,53,.25);}
+.author-badge-circle{width:160px;height:160px;margin:0 auto;border-radius:50%;overflow:hidden;box-shadow:0 10px 24px rgba(229,57,53,.25);}
+.author-badge-circle img{width:100%;height:100%;object-fit:cover;display:block;}
 footer{background:var(--night-deep);color:#C5CEFF;text-align:center;padding:40px 24px;font-size:.92rem;}
 footer a{color:var(--flashlight-yellow);text-decoration:none;font-weight:700;}
 @media (max-width:840px){
@@ -198,7 +199,7 @@ footer a{color:var(--flashlight-yellow);text-decoration:none;font-weight:700;}
   <section id="author">
     <div class="container">
       <div class="author-card">
-        <div class="author-badge-circle"><span>M. G.</span><span>Twist</span></div>
+        <div class="author-badge-circle"><img src="images/MGTwist.JPG" alt="M. G. Twist author badge"></div>
         <div>
           <h2 style="margin:0 0 6px;">About the Author</h2>
           <h3 style="margin:0 0 12px;color:var(--louie-red);">Creating Cozy Stories for Brave Little Hearts</h3>
